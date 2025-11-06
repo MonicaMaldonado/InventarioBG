@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\monica\\source\\repos22\\Inventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\models\\productstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\models\\productstock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\inventario.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\inventario.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\dto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|d:\\users\\monica\\source\\repos22\\inventario\\inventario\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076FEC98-9DE0-4311-8AC8-85F5DEC1AB51}|Inventario\\Inventario.csproj|solutionrelative:inventario\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1260,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Inventario\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Inventario\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:38:12.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Inventario\\Repository\\IUserRepository.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "Inventario\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:37:04.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Program.cs",
+              "RelativeDocumentMoniker": "Inventario\\Program.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Program.cs",
+              "RelativeToolTip": "Inventario\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:29:50.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Inventario\\Models\\User.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\User.cs",
+              "RelativeToolTip": "Inventario\\Models\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:32:14.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Inventario\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Inventario\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:00:49.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Inventario\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Inventario\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAgwEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T20:00:35.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Dto\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Inventario\\Dto\\LoginRequest.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Dto\\LoginRequest.cs",
+              "RelativeToolTip": "Inventario\\Dto\\LoginRequest.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T19:58:32.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Inventario\\Repository\\ProductRepository.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Inventario\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:12:16.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Inventario\\Models\\Product.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\Product.cs",
+              "RelativeToolTip": "Inventario\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:34:42.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\appsettings.json",
+              "RelativeDocumentMoniker": "Inventario\\appsettings.json",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\appsettings.json",
+              "RelativeToolTip": "Inventario\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA8AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T20:03:17.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductStock.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\ProductStock.cs",
+              "RelativeDocumentMoniker": "Inventario\\Models\\ProductStock.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Models\\ProductStock.cs",
+              "RelativeToolTip": "Inventario\\Models\\ProductStock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:37:08.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Inventario\\appsettings.Development.json",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\appsettings.Development.json",
+              "RelativeToolTip": "Inventario\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T20:03:20.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Inventario.http",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Inventario.http",
+              "RelativeDocumentMoniker": "Inventario\\Inventario.http",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Inventario.http",
+              "RelativeToolTip": "Inventario\\Inventario.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-05T20:32:36.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Inventario\\Repository\\IProductRepository.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "Inventario\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T17:11:03.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Inventario\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Users\\monica\\source\\repos22\\Inventario\\Inventario\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Inventario\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:39:36.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 792,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

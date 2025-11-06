@@ -1,0 +1,1316 @@
+2025-11-05 15:16:48.411 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:16:48.521 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:16:48.918 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:16:48.919 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:16:49.103 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:16:49.104 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:16:49.104 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:19:43.653 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:19:43.750 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:19:44.036 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:19:44.037 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:19:44.079 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:19:44.079 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:19:44.079 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:20:57.781 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:20:57.888 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:20:58.193 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:20:58.193 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:20:58.240 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:20:58.240 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:20:58.240 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:23:18.342 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:23:18.414 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:23:18.700 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:23:18.701 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:23:18.747 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:23:18.747 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:23:18.747 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:28:48.687 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:28:48.788 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:28:49.176 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:28:49.176 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:28:49.361 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:28:49.361 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:28:49.361 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:31:32.052 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:31:32.135 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:31:32.392 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:31:32.392 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:31:32.437 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:31:32.437 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:31:32.437 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:32:53.519 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:32:53.593 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:32:53.898 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:32:53.898 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:32:53.955 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:32:53.955 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:32:53.955 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:33:07.113 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger - null null
+2025-11-05 15:33:07.362 -05:00 [INF] HTTP GET /swagger responded 301 in 5.5783 ms
+2025-11-05 15:33:07.382 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger - 301 0 null 277.818ms
+2025-11-05 15:33:07.389 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:33:07.575 -05:00 [INF] HTTP GET /swagger/index.html responded 200 in 183.5295 ms
+2025-11-05 15:33:07.575 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 186.4727ms
+2025-11-05 15:33:07.790 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui.css - null null
+2025-11-05 15:33:07.790 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.css - null null
+2025-11-05 15:33:07.832 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.js - null null
+2025-11-05 15:33:07.837 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui-bundle.js - null null
+2025-11-05 15:33:07.841 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui-standalone-preset.js - null null
+2025-11-05 15:33:07.841 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:33:07.854 -05:00 [INF] HTTP GET /swagger/index.js responded 200 in 20.9847 ms
+2025-11-05 15:33:07.922 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.js - 200 null application/javascript;charset=utf-8 90.3655ms
+2025-11-05 15:33:07.922 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 81.2876ms
+2025-11-05 15:33:07.924 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:33:07.944 -05:00 [INF] HTTP GET /swagger/index.css responded 200 in 113.0952 ms
+2025-11-05 15:33:07.944 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.css - 200 152 text/css 154.5238ms
+2025-11-05 15:33:08.020 -05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 192.3954 ms
+2025-11-05 15:33:08.020 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui.css - 200 23647 text/css 230.3839ms
+2025-11-05 15:33:08.024 -05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 182.8176 ms
+2025-11-05 15:33:08.024 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 183.325ms
+2025-11-05 15:33:08.039 -05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 198.0182 ms
+2025-11-05 15:33:08.040 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 207.7561ms
+2025-11-05 15:33:08.106 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 181.6256ms
+2025-11-05 15:33:08.471 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:33:08.490 -05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 18.8227 ms
+2025-11-05 15:33:08.490 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.877ms
+2025-11-05 15:33:08.537 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/favicon-32x32.png - null null
+2025-11-05 15:33:08.540 -05:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 2.0444 ms
+2025-11-05 15:33:08.540 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/favicon-32x32.png - 200 628 image/png 3.0618ms
+2025-11-05 15:34:28.732 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 15:34:28.735 -05:00 [INF] HTTP POST /api/Auth/login responded 307 in 2.5337 ms
+2025-11-05 15:34:28.735 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 307 0 null 3.2988ms
+2025-11-05 15:34:28.804 -05:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2025-11-05 15:34:28.828 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:34:28.828 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:34:28.829 -05:00 [INF] HTTP OPTIONS /api/Auth/login responded 204 in 25.1632 ms
+2025-11-05 15:34:28.830 -05:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 26.0427ms
+2025-11-05 15:41:34.098 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:41:34.217 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:41:34.534 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:41:34.534 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:41:34.596 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:41:34.596 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:41:34.596 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:41:39.523 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:41:39.890 -05:00 [INF] HTTP GET /swagger/index.html responded 200 in 122.9436 ms
+2025-11-05 15:41:39.895 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 375.146ms
+2025-11-05 15:41:40.012 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:41:40.012 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:41:40.017 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 4.7559ms
+2025-11-05 15:41:40.066 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.6945ms
+2025-11-05 15:41:40.582 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:41:40.612 -05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 29.5161 ms
+2025-11-05 15:41:40.613 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.9144ms
+2025-11-05 15:42:26.333 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 53
+2025-11-05 15:42:26.353 -05:00 [INF] HTTP POST /api/Auth/login responded 307 in 19.3418 ms
+2025-11-05 15:42:26.354 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 307 0 null 20.6183ms
+2025-11-05 15:42:26.451 -05:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2025-11-05 15:42:26.472 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:42:26.474 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:42:26.475 -05:00 [INF] HTTP OPTIONS /api/Auth/login responded 204 in 24.1220 ms
+2025-11-05 15:42:26.476 -05:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 24.9141ms
+2025-11-05 15:53:31.383 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:53:31.455 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:53:31.700 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:53:31.700 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:53:31.752 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:53:31.752 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:53:31.752 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:53:53.370 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:53:53.597 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 231.2645ms
+2025-11-05 15:53:53.655 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:53:53.658 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:53:53.662 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 7.3597ms
+2025-11-05 15:53:53.717 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.4ms
+2025-11-05 15:53:53.839 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:53:53.870 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 30.3033ms
+2025-11-05 15:54:00.300 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 50
+2025-11-05 15:54:00.345 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:54:00.345 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:54:00.628 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:54:00.656 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 15:54:00.697 -05:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 15:54:00.703 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 43.9036ms
+2025-11-05 15:54:00.703 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:54:00.705 -05:00 [INF] HTTP POST /api/Auth/login responded 401 in 385.6491 ms
+2025-11-05 15:54:00.706 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 401 null application/json; charset=utf-8 405.951ms
+2025-11-05 15:55:46.590 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 15:55:46.591 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:55:46.592 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:55:46.627 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:55:46.633 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 15:55:46.938 -05:00 [INF] Executing ObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 15:55:46.939 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 305.5318ms
+2025-11-05 15:55:46.939 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:55:46.939 -05:00 [ERR] HTTP POST /api/Auth/login responded 500 in 349.0037 ms
+2025-11-05 15:55:46.939 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 500 null application/json; charset=utf-8 349.505ms
+2025-11-05 15:56:03.752 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:56:03.838 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:56:04.117 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:56:04.118 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:56:04.200 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:56:04.201 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:56:04.201 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:56:07.010 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:56:07.182 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 175.6253ms
+2025-11-05 15:56:07.238 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:56:07.243 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:56:07.245 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 7.2557ms
+2025-11-05 15:56:07.287 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.6326ms
+2025-11-05 15:56:07.403 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:56:07.427 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.4746ms
+2025-11-05 15:56:09.433 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:56:09.439 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 6.0135ms
+2025-11-05 15:56:09.490 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:56:09.491 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.6863ms
+2025-11-05 15:56:09.496 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:56:09.518 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.1313ms
+2025-11-05 15:56:09.661 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:56:09.676 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.495ms
+2025-11-05 15:56:28.649 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 15:56:28.684 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:56:28.685 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:56:28.761 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:56:28.773 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 15:56:28.933 -05:00 [INF] Executing ObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 15:56:28.941 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 163.3629ms
+2025-11-05 15:56:28.941 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:56:28.943 -05:00 [ERR] HTTP POST /api/Auth/login responded 500 in 278.1287 ms
+2025-11-05 15:56:28.943 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 500 null application/json; charset=utf-8 294.9756ms
+2025-11-05 15:58:49.755 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 15:58:49.829 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 15:58:50.069 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 15:58:50.069 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 15:58:50.113 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 15:58:50.114 -05:00 [INF] Hosting environment: Development
+2025-11-05 15:58:50.114 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 15:59:16.531 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 15:59:16.722 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 194.0789ms
+2025-11-05 15:59:16.774 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 15:59:16.778 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 15:59:16.781 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 7.057ms
+2025-11-05 15:59:16.820 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6895ms
+2025-11-05 15:59:16.902 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 15:59:16.940 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.0284ms
+2025-11-05 15:59:38.244 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 15:59:38.288 -05:00 [INF] CORS policy execution failed.
+2025-11-05 15:59:38.288 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 15:59:38.369 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:59:38.383 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 15:59:38.445 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 15:59:38.450 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 63.9508ms
+2025-11-05 15:59:38.450 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 15:59:38.451 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 189.9084 ms
+2025-11-05 15:59:38.452 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 208.3846ms
+2025-11-05 16:01:47.761 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 352
+2025-11-05 16:01:47.762 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:01:47.762 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:01:47.814 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-11-05 16:01:47.818 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 16:01:47.818 -05:00 [INF] HTTP POST /api/Products responded 401 in 56.1544 ms
+2025-11-05 16:01:47.818 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 401 0 null 56.7453ms
+2025-11-05 16:01:54.598 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:01:54.600 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-05 16:01:54.600 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 16:01:54.600 -05:00 [INF] HTTP GET /api/Products responded 401 in 1.7012 ms
+2025-11-05 16:01:54.601 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 401 0 null 2.856ms
+2025-11-05 16:02:19.252 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 16:02:19.260 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 8.1167ms
+2025-11-05 16:02:19.339 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 16:02:19.340 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.6138ms
+2025-11-05 16:02:19.343 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 16:02:19.362 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.7374ms
+2025-11-05 16:02:19.583 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 16:02:19.591 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.0298ms
+2025-11-05 16:02:37.144 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 16:02:37.144 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:02:37.144 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:02:37.144 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:02:37.145 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 16:02:37.148 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 16:02:37.148 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 3.2784ms
+2025-11-05 16:02:37.149 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:02:37.149 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 4.7395 ms
+2025-11-05 16:02:37.149 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 5.367ms
+2025-11-05 16:04:17.193 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:04:17.268 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:04:17.278 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:13:34.008 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 16:13:34.089 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 16:13:34.326 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 16:13:34.327 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 16:13:34.371 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 16:13:34.371 -05:00 [INF] Hosting environment: Development
+2025-11-05 16:13:34.371 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 16:14:02.509 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 16:14:02.701 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 195.4956ms
+2025-11-05 16:14:02.839 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 16:14:02.845 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 5.8356ms
+2025-11-05 16:14:02.866 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 16:14:02.936 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 69.3019ms
+2025-11-05 16:14:03.077 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 16:14:03.113 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 35.5642ms
+2025-11-05 16:14:21.541 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 16:14:21.583 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:14:21.583 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:14:21.761 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:14:21.783 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 16:14:21.875 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 16:14:21.883 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 97.3312ms
+2025-11-05 16:14:21.883 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:14:21.884 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 326.6490 ms
+2025-11-05 16:14:21.885 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 344.0154ms
+2025-11-05 16:14:56.879 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:14:56.983 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:14:56.989 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:16:12.122 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 16:16:12.190 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 16:16:12.417 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 16:16:12.417 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 16:16:12.466 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 16:16:12.466 -05:00 [INF] Hosting environment: Development
+2025-11-05 16:16:12.466 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 16:16:35.728 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 16:16:35.931 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 206.1054ms
+2025-11-05 16:16:35.983 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 16:16:35.983 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 16:16:35.988 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 4.9515ms
+2025-11-05 16:16:36.026 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.0834ms
+2025-11-05 16:16:36.181 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 16:16:36.200 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.4198ms
+2025-11-05 16:16:41.802 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:16:41.935 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-05 16:16:41.937 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 16:16:41.939 -05:00 [INF] HTTP GET /api/Products responded 401 in 108.7065 ms
+2025-11-05 16:16:41.939 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 401 0 null 137.9319ms
+2025-11-05 16:17:03.604 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 16:17:03.608 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:17:03.608 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:17:03.612 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:17:03.631 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 16:17:03.686 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 16:17:03.692 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 57.9021ms
+2025-11-05 16:17:03.692 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:17:03.692 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 87.5887 ms
+2025-11-05 16:17:03.692 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 88.6013ms
+2025-11-05 16:17:44.808 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:17:44.844 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:17:44.848 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:33:36.589 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 951740.4289ms
+2025-11-05 16:33:36.591 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:33:36.594 -05:00 [ERR] HTTP GET /api/Products responded 500 in 951784.6770 ms
+System.Data.SqlClient.SqlException (0x80131904): A connection was successfully established with the server, but then an error occurred during the login process. (provider: Shared Memory Provider, error: 0 - No hay ningún proceso en el otro extremo de la canalización.)
+ ---> System.ComponentModel.Win32Exception (233): No hay ningún proceso en el otro extremo de la canalización.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+ClientConnectionId:4fd46785-d742-42fd-bc23-8053b313fb13
+Error Number:233,State:0,Class:20
+2025-11-05 16:33:36.687 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): A connection was successfully established with the server, but then an error occurred during the login process. (provider: Shared Memory Provider, error: 0 - No hay ningún proceso en el otro extremo de la canalización.)
+ ---> System.ComponentModel.Win32Exception (233): No hay ningún proceso en el otro extremo de la canalización.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:4fd46785-d742-42fd-bc23-8053b313fb13
+Error Number:233,State:0,Class:20
+2025-11-05 16:33:36.697 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 500 null text/plain; charset=utf-8 951888.3493ms
+2025-11-05 16:33:39.852 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:33:39.856 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:33:39.856 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:39:46.226 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 366369.2893ms
+2025-11-05 16:39:46.226 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:39:46.227 -05:00 [ERR] HTTP GET /api/Products responded 500 in 366374.8363 ms
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+ClientConnectionId:c03f99c1-e32c-463e-962c-bb95be577f80
+Error Number:4060,State:1,Class:11
+2025-11-05 16:39:46.230 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:c03f99c1-e32c-463e-962c-bb95be577f80
+Error Number:4060,State:1,Class:11
+2025-11-05 16:39:46.234 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 500 null text/plain; charset=utf-8 366382.306ms
+2025-11-05 16:39:48.763 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:39:48.763 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:39:48.764 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:39:50.923 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 2159.3748ms
+2025-11-05 16:39:50.924 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:39:50.924 -05:00 [ERR] HTTP GET /api/Products responded 500 in 2161.2849 ms
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+ClientConnectionId:326db760-d48e-4033-b7bb-6a21d2902909
+Error Number:4060,State:1,Class:11
+2025-11-05 16:39:50.926 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:326db760-d48e-4033-b7bb-6a21d2902909
+Error Number:4060,State:1,Class:11
+2025-11-05 16:39:50.931 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 500 null text/plain; charset=utf-8 2168.2554ms
+2025-11-05 16:39:58.129 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:39:58.132 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:39:58.132 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:40:52.084 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 16:40:52.181 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 16:40:52.447 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 16:40:52.448 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 16:40:52.489 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 16:40:52.489 -05:00 [INF] Hosting environment: Development
+2025-11-05 16:40:52.489 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 16:41:13.935 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 16:41:14.164 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 232.8828ms
+2025-11-05 16:41:14.248 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 16:41:14.248 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 16:41:14.251 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.9197ms
+2025-11-05 16:41:14.284 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.7661ms
+2025-11-05 16:41:14.508 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 16:41:14.533 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.1419ms
+2025-11-05 16:41:35.704 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 16:41:35.755 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:41:35.755 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:41:35.952 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:41:35.969 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 16:41:36.044 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 16:41:36.051 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 77.9602ms
+2025-11-05 16:41:36.051 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:41:36.053 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 329.1183 ms
+2025-11-05 16:41:36.054 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 349.5346ms
+2025-11-05 16:42:07.073 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:42:07.143 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:42:07.147 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:43:50.482 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 103335.0331ms
+2025-11-05 16:43:50.484 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:43:50.486 -05:00 [ERR] HTTP GET /api/Products responded 500 in 103411.6092 ms
+System.Data.SqlClient.SqlException (0x80131904): A connection was successfully established with the server, but then an error occurred during the login process. (provider: Shared Memory Provider, error: 0 - No hay ningún proceso en el otro extremo de la canalización.)
+ ---> System.ComponentModel.Win32Exception (233): No hay ningún proceso en el otro extremo de la canalización.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+ClientConnectionId:5236ec33-d16e-4c2b-b1d6-dddafe0530ee
+Error Number:233,State:0,Class:20
+2025-11-05 16:43:50.556 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): A connection was successfully established with the server, but then an error occurred during the login process. (provider: Shared Memory Provider, error: 0 - No hay ningún proceso en el otro extremo de la canalización.)
+ ---> System.ComponentModel.Win32Exception (233): No hay ningún proceso en el otro extremo de la canalización.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:5236ec33-d16e-4c2b-b1d6-dddafe0530ee
+Error Number:233,State:0,Class:20
+2025-11-05 16:43:50.561 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 500 null text/plain; charset=utf-8 103487.3272ms
+2025-11-05 16:43:54.599 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:43:54.606 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:43:54.606 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 16:44:05.521 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 10914.331ms
+2025-11-05 16:44:05.521 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:44:05.523 -05:00 [ERR] HTTP GET /api/Products responded 500 in 10922.5872 ms
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+ClientConnectionId:d0c8f8b6-9dca-44f5-8d36-00c1202f1a28
+Error Number:4060,State:1,Class:11
+2025-11-05 16:44:05.526 -05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.Data.SqlClient.SqlException (0x80131904): Cannot open database "Inventario" requested by the login. The login failed.
+Login failed for user 'sa'.
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.MultiMapAsync[TFirst,TSecond,TThird,TFourth,TFifth,TSixth,TSeventh,TReturn](IDbConnection cnn, CommandDefinition command, Delegate map, String splitOn) in /_/Dapper/SqlMapper.Async.cs:line 938
+   at Inventario.Repository.ProductRepository.GetProductsAsync() in D:\Users\monica\source\repos22\Inventario\Inventario\Repository\ProductRepository.cs:line 44
+   at Inventario.Controllers.ProductsController.GetProducts() in D:\Users\monica\source\repos22\Inventario\Inventario\Controllers\ProductsController.cs:line 27
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:d0c8f8b6-9dca-44f5-8d36-00c1202f1a28
+Error Number:4060,State:1,Class:11
+2025-11-05 16:44:05.528 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 500 null text/plain; charset=utf-8 10929.5307ms
+2025-11-05 16:44:10.900 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 16:44:10.917 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 16.2267ms
+2025-11-05 16:44:10.977 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 16:44:10.978 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.7183ms
+2025-11-05 16:44:10.983 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 16:44:11.007 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.859ms
+2025-11-05 16:44:11.223 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 16:44:11.239 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.4227ms
+2025-11-05 16:44:20.199 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:44:20.203 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-05 16:44:20.207 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 16:44:20.208 -05:00 [INF] HTTP GET /api/Products responded 401 in 8.0832 ms
+2025-11-05 16:44:20.208 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 401 0 null 9.3818ms
+2025-11-05 16:44:22.383 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:44:22.384 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-05 16:44:22.384 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 16:44:22.384 -05:00 [INF] HTTP GET /api/Products responded 401 in 0.7374 ms
+2025-11-05 16:44:22.385 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 401 0 null 2.0187ms
+2025-11-05 16:44:41.869 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 16:44:41.869 -05:00 [INF] CORS policy execution failed.
+2025-11-05 16:44:41.869 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 16:44:41.870 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:44:41.870 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 16:44:41.872 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 16:44:41.872 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 2.2701ms
+2025-11-05 16:44:41.872 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 16:44:41.872 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 3.3430 ms
+2025-11-05 16:44:41.873 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 4.1859ms
+2025-11-05 16:45:27.426 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 16:45:27.438 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 16:45:27.438 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 17:24:07.151 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 17:24:07.511 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 17:24:07.891 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 17:24:07.892 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 17:24:07.955 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 17:24:07.955 -05:00 [INF] Hosting environment: Development
+2025-11-05 17:24:07.955 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 17:24:17.810 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 17:24:18.135 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 331.7875ms
+2025-11-05 17:24:18.243 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 17:24:18.247 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 4.3547ms
+2025-11-05 17:24:18.249 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 17:24:18.319 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 69.1598ms
+2025-11-05 17:24:18.702 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 17:24:18.755 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 53.4752ms
+2025-11-05 17:24:37.728 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 17:24:37.781 -05:00 [INF] CORS policy execution failed.
+2025-11-05 17:24:37.781 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 17:24:38.087 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 17:24:38.115 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 17:24:38.207 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 17:24:38.215 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 96.6397ms
+2025-11-05 17:24:38.216 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 17:24:38.218 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 466.4927 ms
+2025-11-05 17:24:38.219 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 490.8907ms
+2025-11-05 17:25:01.366 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 17:25:01.413 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 17:25:01.418 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 17:25:02.047 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 17:25:02.060 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 641.237ms
+2025-11-05 17:25:02.060 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 17:25:02.061 -05:00 [INF] HTTP GET /api/Products responded 200 in 695.0690 ms
+2025-11-05 17:25:02.063 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 702.593ms
+2025-11-05 17:25:17.125 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products/2 - null null
+2025-11-05 17:25:17.133 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProduct (Inventario)'
+2025-11-05 17:25:17.140 -05:00 [INF] Route matched with {action = "GetProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] GetProduct(Int32) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 17:25:17.181 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Models.Product'.
+2025-11-05 17:25:17.181 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProduct (Inventario) in 41.0415ms
+2025-11-05 17:25:17.181 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProduct (Inventario)'
+2025-11-05 17:25:17.181 -05:00 [INF] HTTP GET /api/Products/2 responded 200 in 55.9879 ms
+2025-11-05 17:25:17.182 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products/2 - 200 null application/json; charset=utf-8 57.2267ms
+2025-11-05 17:26:58.965 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 17:26:59.160 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 17:26:59.539 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 17:26:59.664 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 17:26:59.767 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 17:26:59.767 -05:00 [INF] Hosting environment: Development
+2025-11-05 17:26:59.767 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 17:27:37.415 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products/2 - null null
+2025-11-05 17:27:37.670 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProduct (Inventario)'
+2025-11-05 17:27:37.698 -05:00 [INF] Route matched with {action = "GetProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] GetProduct(Int32) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 17:27:38.073 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Models.Product'.
+2025-11-05 17:27:38.102 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProduct (Inventario) in 400.1352ms
+2025-11-05 17:27:38.103 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProduct (Inventario)'
+2025-11-05 17:27:38.105 -05:00 [INF] HTTP GET /api/Products/2 responded 200 in 649.1393 ms
+2025-11-05 17:27:38.110 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products/2 - 200 null application/json; charset=utf-8 701.6202ms
+2025-11-05 18:17:24.261 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 18:17:24.650 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 18:17:25.064 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 18:17:25.065 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 18:17:25.265 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 18:17:25.265 -05:00 [INF] Hosting environment: Development
+2025-11-05 18:17:25.265 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 18:17:33.773 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 18:17:34.137 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 371.5992ms
+2025-11-05 18:17:34.283 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 18:17:34.283 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 18:17:34.288 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 3.9043ms
+2025-11-05 18:17:34.335 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.6675ms
+2025-11-05 18:17:34.595 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 18:17:34.616 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.6891ms
+2025-11-05 18:17:53.635 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 18:17:53.685 -05:00 [INF] CORS policy execution failed.
+2025-11-05 18:17:53.685 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 18:17:54.006 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 18:17:54.034 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 18:17:54.122 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 18:17:54.129 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 91.8239ms
+2025-11-05 18:17:54.129 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 18:17:54.131 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 475.4802 ms
+2025-11-05 18:17:54.132 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 496.9402ms
+2025-11-05 18:18:36.457 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 18:18:36.564 -05:00 [INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.FormatException: IDX10400: Unable to decode: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64url encoded string.
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoder.Decode(ReadOnlySpan`1 strSpan, Span`1 output, Boolean needReplace, Int32 decodedLength)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoder.Decode(ReadOnlySpan`1 strSpan, Span`1 output)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2025-11-05 18:18:36.580 -05:00 [INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+2025-11-05 18:18:36.587 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-05 18:18:36.592 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 18:18:36.592 -05:00 [INF] HTTP GET /api/Products responded 401 in 132.8640 ms
+2025-11-05 18:18:36.592 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 401 0 null 134.8225ms
+2025-11-05 18:19:22.201 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - null null
+2025-11-05 18:19:22.282 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 18:19:22.291 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 18:19:23.143 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 18:19:23.171 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 873.2467ms
+2025-11-05 18:19:23.173 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 18:19:23.175 -05:00 [INF] HTTP GET /api/Products responded 200 in 936.6995 ms
+2025-11-05 18:19:23.177 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 986.9902ms
+2025-11-05 22:52:01.551 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 22:52:02.103 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 22:52:02.469 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 22:52:02.470 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 22:52:02.523 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 22:52:02.523 -05:00 [INF] Hosting environment: Development
+2025-11-05 22:52:02.523 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 22:52:03.253 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 22:52:03.481 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 232.7664ms
+2025-11-05 22:52:03.910 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 22:52:03.917 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 6.8544ms
+2025-11-05 22:52:03.970 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 22:52:04.033 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.4053ms
+2025-11-05 22:52:04.210 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 22:52:04.240 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.6164ms
+2025-11-05 22:52:05.714 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 22:52:05.720 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 5.7532ms
+2025-11-05 22:52:05.777 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 22:52:05.778 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.4527ms
+2025-11-05 22:52:05.782 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 22:52:05.797 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.4227ms
+2025-11-05 22:52:05.946 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 22:52:05.955 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.0836ms
+2025-11-05 22:58:15.355 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 22:58:15.368 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 13.8271ms
+2025-11-05 22:58:15.415 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 22:58:15.415 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.5929ms
+2025-11-05 22:58:15.419 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 22:58:15.446 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.9484ms
+2025-11-05 22:58:15.549 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 22:58:15.563 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.0289ms
+2025-11-05 23:06:48.749 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 23:06:48.970 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 23:06:49.404 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 23:06:49.404 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 23:06:49.460 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 23:06:49.461 -05:00 [INF] Hosting environment: Development
+2025-11-05 23:06:49.461 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 23:07:03.915 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:07:04.368 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 463.9807ms
+2025-11-05 23:07:04.464 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:07:04.472 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 8.101ms
+2025-11-05 23:07:04.497 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:07:04.544 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.712ms
+2025-11-05 23:07:10.174 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:07:10.181 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 7.8715ms
+2025-11-05 23:07:10.224 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:07:10.224 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:07:10.225 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.8681ms
+2025-11-05 23:07:10.259 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.2157ms
+2025-11-05 23:07:10.366 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 23:07:10.392 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.8388ms
+2025-11-05 23:07:11.170 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:07:11.172 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 2.3018ms
+2025-11-05 23:07:11.221 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:07:11.221 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:07:11.222 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.9566ms
+2025-11-05 23:07:11.229 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 8.04ms
+2025-11-05 23:07:11.343 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 23:07:11.355 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.6682ms
+2025-11-05 23:08:07.061 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Auth/Login - null null
+2025-11-05 23:08:07.107 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:07.110 -05:00 [INF] HTTP OPTIONS /api/Auth/Login responded 204 in 31.2017 ms
+2025-11-05 23:08:07.115 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Auth/Login - 204 null null 50.686ms
+2025-11-05 23:08:07.156 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/Login - application/json 36
+2025-11-05 23:08:07.157 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:07.527 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:08:07.552 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 23:08:07.594 -05:00 [INF] Executing UnauthorizedObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 23:08:07.604 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 46.6046ms
+2025-11-05 23:08:07.604 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:08:07.604 -05:00 [INF] HTTP POST /api/Auth/Login responded 401 in 448.2059 ms
+2025-11-05 23:08:07.604 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/Login - 401 null application/json; charset=utf-8 448.9096ms
+2025-11-05 23:08:24.009 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Auth/Login - null null
+2025-11-05 23:08:24.010 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:24.010 -05:00 [INF] HTTP OPTIONS /api/Auth/Login responded 204 in 0.5643 ms
+2025-11-05 23:08:24.011 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Auth/Login - 204 null null 1.3073ms
+2025-11-05 23:08:24.012 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/Login - application/json 45
+2025-11-05 23:08:24.012 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:24.050 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:08:24.050 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 23:08:24.133 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 23:08:24.133 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 82.605ms
+2025-11-05 23:08:24.133 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:08:24.133 -05:00 [INF] HTTP POST /api/Auth/Login responded 200 in 121.2284 ms
+2025-11-05 23:08:24.133 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/Login - 200 null application/json; charset=utf-8 121.5636ms
+2025-11-05 23:08:24.139 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:08:24.139 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:24.139 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.2847 ms
+2025-11-05 23:08:24.139 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 0.7251ms
+2025-11-05 23:08:24.142 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:08:24.142 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:24.203 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:08:24.211 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:08:25.363 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:08:25.384 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 1172.5419ms
+2025-11-05 23:08:25.385 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:08:25.385 -05:00 [INF] HTTP GET /api/Products responded 200 in 1243.0139 ms
+2025-11-05 23:08:25.386 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 1244.8529ms
+2025-11-05 23:08:54.615 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:08:54.620 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:54.620 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.3023 ms
+2025-11-05 23:08:54.620 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 9.8857ms
+2025-11-05 23:08:54.621 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 53
+2025-11-05 23:08:54.622 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:08:54.624 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:08:54.627 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:08:54.638 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:08:54.655 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 27.5755ms
+2025-11-05 23:08:54.655 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:08:54.655 -05:00 [INF] HTTP POST /api/Products responded 400 in 33.7688 ms
+2025-11-05 23:08:54.655 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 34.0738ms
+2025-11-05 23:20:49.977 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 23:20:50.087 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 23:20:50.507 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 23:20:50.508 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 23:20:50.563 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 23:20:50.563 -05:00 [INF] Hosting environment: Development
+2025-11-05 23:20:50.563 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 23:20:56.722 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:20:56.974 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 258.8463ms
+2025-11-05 23:20:57.089 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:20:57.102 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 12.4742ms
+2025-11-05 23:20:57.126 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:20:57.235 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 108.247ms
+2025-11-05 23:20:57.554 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 23:20:57.580 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.3471ms
+2025-11-05 23:21:01.629 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:21:01.726 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:21:01.730 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 71.7161 ms
+2025-11-05 23:21:01.733 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 103.0874ms
+2025-11-05 23:21:01.736 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:21:01.739 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:21:02.032 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:21:02.057 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:21:03.035 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:21:03.055 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 994.3332ms
+2025-11-05 23:21:03.055 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:21:03.056 -05:00 [INF] HTTP GET /api/Products responded 200 in 1319.2275 ms
+2025-11-05 23:21:03.057 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 1321.1614ms
+2025-11-05 23:21:22.582 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:21:22.583 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:21:22.583 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.6573 ms
+2025-11-05 23:21:22.583 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 1.312ms
+2025-11-05 23:21:22.585 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 58
+2025-11-05 23:21:22.585 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:21:22.598 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:21:22.612 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:21:22.649 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:21:22.665 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 52.4366ms
+2025-11-05 23:21:22.665 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:21:22.665 -05:00 [INF] HTTP POST /api/Products responded 400 in 80.3155 ms
+2025-11-05 23:21:22.665 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 80.7807ms
+2025-11-05 23:33:52.645 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 23:33:52.785 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 23:33:53.251 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 23:33:53.252 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 23:33:53.574 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 23:33:53.575 -05:00 [INF] Hosting environment: Development
+2025-11-05 23:33:53.575 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 23:34:50.709 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:34:51.065 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 363.2237ms
+2025-11-05 23:34:51.294 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:34:51.294 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:34:51.297 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 9.0796ms
+2025-11-05 23:34:51.339 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.1861ms
+2025-11-05 23:34:51.881 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:34:51.885 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 4.5666ms
+2025-11-05 23:34:51.936 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:34:51.936 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 0.3995ms
+2025-11-05 23:34:51.937 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:34:51.958 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.1434ms
+2025-11-05 23:34:52.261 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 23:34:52.289 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 28.5895ms
+2025-11-05 23:35:15.921 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:35:15.999 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:35:16.005 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 50.2389 ms
+2025-11-05 23:35:16.009 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 87.2226ms
+2025-11-05 23:35:16.052 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:35:16.055 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:35:16.409 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:35:16.430 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:35:17.357 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:35:17.380 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 946.9997ms
+2025-11-05 23:35:17.381 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:35:17.383 -05:00 [INF] HTTP GET /api/Products responded 200 in 1330.2912 ms
+2025-11-05 23:35:17.385 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 1333.5846ms
+2025-11-05 23:35:20.022 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:35:20.023 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:35:20.027 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:35:20.028 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:35:20.055 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:35:20.056 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 26.919ms
+2025-11-05 23:35:20.056 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:35:20.056 -05:00 [INF] HTTP GET /api/Products responded 200 in 33.7125 ms
+2025-11-05 23:35:20.056 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 34.7925ms
+2025-11-05 23:35:28.497 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:35:28.497 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:35:28.497 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.2656 ms
+2025-11-05 23:35:28.498 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 1.2388ms
+2025-11-05 23:35:28.499 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 47
+2025-11-05 23:35:28.500 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:35:28.505 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:35:28.518 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:35:28.551 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:35:28.567 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 49.788ms
+2025-11-05 23:35:28.568 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:35:28.568 -05:00 [INF] HTTP POST /api/Products responded 400 in 68.2182 ms
+2025-11-05 23:35:28.568 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 68.6507ms
+2025-11-05 23:48:21.181 -05:00 [INF] Iniciando la aplicación...
+2025-11-05 23:48:21.628 -05:00 [INF] User profile is available. Using 'C:\Users\Monica Maldonado\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-05 23:48:22.016 -05:00 [INF] Now listening on: https://localhost:7252
+2025-11-05 23:48:22.016 -05:00 [INF] Now listening on: http://localhost:5105
+2025-11-05 23:48:22.246 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-05 23:48:22.247 -05:00 [INF] Hosting environment: Development
+2025-11-05 23:48:22.247 -05:00 [INF] Content root path: D:\Users\monica\source\repos22\Inventario\Inventario
+2025-11-05 23:48:54.192 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/index.html - null null
+2025-11-05 23:48:54.801 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/index.html - 200 null text/html;charset=utf-8 628.4109ms
+2025-11-05 23:48:55.019 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-05 23:48:55.021 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 2.8649ms
+2025-11-05 23:48:55.077 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/_vs/browserLink - null null
+2025-11-05 23:48:55.129 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.1874ms
+2025-11-05 23:48:55.506 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - null null
+2025-11-05 23:48:55.549 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 43.2441ms
+2025-11-05 23:49:09.667 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:49:09.731 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:49:09.739 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 47.5887 ms
+2025-11-05 23:49:09.741 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 74.1044ms
+2025-11-05 23:49:09.746 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:49:09.748 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:49:10.101 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:49:10.138 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:49:11.182 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:49:11.220 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 1075.2094ms
+2025-11-05 23:49:11.221 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:49:11.222 -05:00 [INF] HTTP GET /api/Products responded 200 in 1475.4764 ms
+2025-11-05 23:49:11.223 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 1477.5004ms
+2025-11-05 23:49:19.791 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:49:19.792 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:49:19.792 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.6244 ms
+2025-11-05 23:49:19.793 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 1.3683ms
+2025-11-05 23:49:19.794 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:49:19.794 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:49:19.796 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:49:19.804 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:49:19.846 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:49:19.862 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 58.391ms
+2025-11-05 23:49:19.862 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:49:19.862 -05:00 [INF] HTTP POST /api/Products responded 400 in 68.0398 ms
+2025-11-05 23:49:19.862 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 68.3283ms
+2025-11-05 23:49:24.426 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:49:24.426 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:49:24.429 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:49:24.429 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:49:24.445 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:49:24.446 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 16.591ms
+2025-11-05 23:49:24.446 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:49:24.446 -05:00 [INF] HTTP GET /api/Products responded 200 in 19.6642 ms
+2025-11-05 23:49:24.446 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 20.3122ms
+2025-11-05 23:53:00.652 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:53:00.652 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:00.652 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1694 ms
+2025-11-05 23:53:00.652 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 0.5768ms
+2025-11-05 23:53:00.654 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:00.654 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:00.655 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:00.655 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:00.657 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:00.657 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 1.8062ms
+2025-11-05 23:53:00.657 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:00.657 -05:00 [INF] HTTP POST /api/Products responded 400 in 3.6496 ms
+2025-11-05 23:53:00.658 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 4.0417ms
+2025-11-05 23:53:01.994 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:01.994 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:01.995 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:01.995 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:01.996 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:01.996 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 1.1057ms
+2025-11-05 23:53:01.996 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:01.996 -05:00 [INF] HTTP POST /api/Products responded 400 in 2.1010 ms
+2025-11-05 23:53:01.996 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 2.6237ms
+2025-11-05 23:53:02.269 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:02.270 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:02.270 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.270 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:02.271 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:02.271 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.6421ms
+2025-11-05 23:53:02.271 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.271 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.3943 ms
+2025-11-05 23:53:02.271 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.7611ms
+2025-11-05 23:53:02.476 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:02.477 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:02.477 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.478 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:02.479 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:02.479 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 1.4459ms
+2025-11-05 23:53:02.479 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.479 -05:00 [INF] HTTP POST /api/Products responded 400 in 2.5939 ms
+2025-11-05 23:53:02.479 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 3.4017ms
+2025-11-05 23:53:02.649 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:02.649 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:02.650 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.650 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:02.650 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:02.650 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.4417ms
+2025-11-05 23:53:02.650 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.650 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.0358 ms
+2025-11-05 23:53:02.650 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.3155ms
+2025-11-05 23:53:02.842 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:02.842 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:02.843 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.843 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:02.843 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:02.843 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.6043ms
+2025-11-05 23:53:02.843 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:02.843 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.4234 ms
+2025-11-05 23:53:02.843 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.8437ms
+2025-11-05 23:53:03.030 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.031 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.068 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.068 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.069 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.069 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.4532ms
+2025-11-05 23:53:03.069 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.069 -05:00 [INF] HTTP POST /api/Products responded 400 in 38.0823 ms
+2025-11-05 23:53:03.069 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 38.7978ms
+2025-11-05 23:53:03.209 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.209 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.209 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.210 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.210 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.210 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.4242ms
+2025-11-05 23:53:03.210 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.210 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.0903 ms
+2025-11-05 23:53:03.210 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.4075ms
+2025-11-05 23:53:03.398 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.399 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.399 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.399 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.400 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.401 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 1.2706ms
+2025-11-05 23:53:03.401 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.401 -05:00 [INF] HTTP POST /api/Products responded 400 in 2.2123 ms
+2025-11-05 23:53:03.401 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 2.7087ms
+2025-11-05 23:53:03.586 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.586 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.587 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.587 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.588 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.588 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.9993ms
+2025-11-05 23:53:03.588 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.588 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.8431 ms
+2025-11-05 23:53:03.588 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 2.2376ms
+2025-11-05 23:53:03.783 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.783 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.783 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.783 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.784 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.784 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.4958ms
+2025-11-05 23:53:03.784 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.784 -05:00 [INF] HTTP POST /api/Products responded 400 in 0.9915 ms
+2025-11-05 23:53:03.784 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.2495ms
+2025-11-05 23:53:03.977 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:03.977 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:03.978 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.978 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:03.978 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:03.979 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.6255ms
+2025-11-05 23:53:03.979 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:03.979 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.2213 ms
+2025-11-05 23:53:03.979 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.6931ms
+2025-11-05 23:53:04.191 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:04.191 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:04.191 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.191 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:04.192 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:04.192 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.475ms
+2025-11-05 23:53:04.192 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.192 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.2471 ms
+2025-11-05 23:53:04.192 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.6363ms
+2025-11-05 23:53:04.397 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:04.397 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:04.398 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.398 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:04.398 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:04.399 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.5849ms
+2025-11-05 23:53:04.399 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.399 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.2539 ms
+2025-11-05 23:53:04.399 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.6675ms
+2025-11-05 23:53:04.595 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:04.596 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:04.596 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.596 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:04.596 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:04.597 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.3898ms
+2025-11-05 23:53:04.597 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.597 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.1724 ms
+2025-11-05 23:53:04.597 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.4838ms
+2025-11-05 23:53:04.785 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:04.785 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:04.786 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.786 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:04.787 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:04.787 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 1.1674ms
+2025-11-05 23:53:04.787 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:04.787 -05:00 [INF] HTTP POST /api/Products responded 400 in 2.0742 ms
+2025-11-05 23:53:04.787 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 2.4609ms
+2025-11-05 23:53:05.074 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 43
+2025-11-05 23:53:05.074 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:53:05.075 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:05.075 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:53:05.075 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:53:05.075 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.4273ms
+2025-11-05 23:53:05.075 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:53:05.075 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.0562 ms
+2025-11-05 23:53:05.075 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.6137ms
+2025-11-05 23:54:19.442 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:54:19.442 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:54:19.443 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.4725 ms
+2025-11-05 23:54:19.443 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 6.851ms
+2025-11-05 23:54:19.445 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:54:19.445 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:54:19.446 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:54:19.446 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:54:19.449 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:54:19.450 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 3.5787ms
+2025-11-05 23:54:19.450 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:54:19.450 -05:00 [INF] HTTP GET /api/Products responded 200 in 4.5563 ms
+2025-11-05 23:54:19.450 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 5.1489ms
+2025-11-05 23:54:25.856 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:54:25.856 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:54:25.856 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.1844 ms
+2025-11-05 23:54:25.856 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 0.7605ms
+2025-11-05 23:54:25.858 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 45
+2025-11-05 23:54:25.858 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:54:25.859 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:54:25.859 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:54:25.859 -05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-05 23:54:25.859 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 0.449ms
+2025-11-05 23:54:25.859 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:54:25.859 -05:00 [INF] HTTP POST /api/Products responded 400 in 1.0615 ms
+2025-11-05 23:54:25.859 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 400 null application/problem+json; charset=utf-8 1.3795ms
+2025-11-05 23:55:34.127 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 321
+2025-11-05 23:55:34.128 -05:00 [INF] CORS policy execution failed.
+2025-11-05 23:55:34.128 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 23:55:34.133 -05:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-11-05 23:55:34.140 -05:00 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-05 23:55:34.140 -05:00 [INF] HTTP POST /api/Products responded 401 in 12.6739 ms
+2025-11-05 23:55:34.141 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 401 0 null 13.6621ms
+2025-11-05 23:55:55.757 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Auth/login - application/json 54
+2025-11-05 23:55:55.761 -05:00 [INF] CORS policy execution failed.
+2025-11-05 23:55:55.761 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 23:55:55.761 -05:00 [INF] Executing endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:55:55.763 -05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Inventario.Dto.LoginRequest) on controller Inventario.Controllers.AuthController (Inventario).
+2025-11-05 23:55:55.870 -05:00 [INF] Executing OkObjectResult, writing value of type 'Inventario.Dto.LoginResponse'.
+2025-11-05 23:55:55.871 -05:00 [INF] Executed action Inventario.Controllers.AuthController.Login (Inventario) in 108.0306ms
+2025-11-05 23:55:55.872 -05:00 [INF] Executed endpoint 'Inventario.Controllers.AuthController.Login (Inventario)'
+2025-11-05 23:55:55.872 -05:00 [INF] HTTP POST /api/Auth/login responded 200 in 110.7289 ms
+2025-11-05 23:55:55.872 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Auth/login - 200 null application/json; charset=utf-8 114.2905ms
+2025-11-05 23:56:17.887 -05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5105/api/Products - application/json 321
+2025-11-05 23:56:17.891 -05:00 [INF] CORS policy execution failed.
+2025-11-05 23:56:17.891 -05:00 [INF] Request origin http://localhost:5105 does not have permission to access the resource.
+2025-11-05 23:56:17.891 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:56:17.892 -05:00 [INF] Route matched with {action = "PostProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Inventario.Models.Product]] PostProduct(Inventario.Models.Product) on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:56:18.495 -05:00 [INF] Executing CreatedAtActionResult, writing value of type 'Inventario.Models.Product'.
+2025-11-05 23:56:18.528 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.PostProduct (Inventario) in 636.1945ms
+2025-11-05 23:56:18.528 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.PostProduct (Inventario)'
+2025-11-05 23:56:18.528 -05:00 [INF] HTTP POST /api/Products responded 201 in 636.9626 ms
+2025-11-05 23:56:18.528 -05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5105/api/Products - 201 null application/json; charset=utf-8 646.566ms
+2025-11-05 23:56:30.777 -05:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5105/api/Products - null null
+2025-11-05 23:56:30.777 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:56:30.777 -05:00 [INF] HTTP OPTIONS /api/Products responded 204 in 0.3409 ms
+2025-11-05 23:56:30.778 -05:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5105/api/Products - 204 null null 1.0471ms
+2025-11-05 23:56:30.780 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:56:30.780 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:56:30.781 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:30.781 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:56:30.799 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:56:30.799 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 17.9629ms
+2025-11-05 23:56:30.799 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:30.799 -05:00 [INF] HTTP GET /api/Products responded 200 in 18.8402 ms
+2025-11-05 23:56:30.799 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 19.5221ms
+2025-11-05 23:56:32.448 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:56:32.448 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:56:32.449 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:32.449 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:56:32.449 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:56:32.450 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 1.0685ms
+2025-11-05 23:56:32.450 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:32.450 -05:00 [INF] HTTP GET /api/Products responded 200 in 1.7217 ms
+2025-11-05 23:56:32.450 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 2.1452ms
+2025-11-05 23:56:33.803 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5105/api/Products - application/json null
+2025-11-05 23:56:33.804 -05:00 [INF] CORS policy execution successful.
+2025-11-05 23:56:33.804 -05:00 [INF] Executing endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:33.804 -05:00 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Inventario.Models.Product]]] GetProducts() on controller Inventario.Controllers.ProductsController (Inventario).
+2025-11-05 23:56:33.807 -05:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Inventario.Models.Product, Inventario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-05 23:56:33.807 -05:00 [INF] Executed action Inventario.Controllers.ProductsController.GetProducts (Inventario) in 2.8401ms
+2025-11-05 23:56:33.807 -05:00 [INF] Executed endpoint 'Inventario.Controllers.ProductsController.GetProducts (Inventario)'
+2025-11-05 23:56:33.807 -05:00 [INF] HTTP GET /api/Products responded 200 in 3.5415 ms
+2025-11-05 23:56:33.807 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5105/api/Products - 200 null application/json; charset=utf-8 3.9637ms
